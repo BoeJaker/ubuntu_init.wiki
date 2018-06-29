@@ -1,0 +1,1 @@
+This collection of scripts updates files atomically between Cloud, FTP, SSH, SAMBA & USB a-synchronously 
